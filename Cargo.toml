@@ -3,7 +3,7 @@ name = "vocative-generator"
 version = "1.0.0"
 edition = "2021"
 authors = ["Jan Alexandr Kopřiva <jan.alexandr.kopriva@gmail.com>"]
-description = "Convert Czech first names into the vocative case in bulk."
+description = "Converts Czech names to the vocative case in bulk."
 license = "MIT"
 repository = "https://github.com/koprjaa/vocative-generator"
 
